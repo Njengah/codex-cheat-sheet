@@ -33,6 +33,7 @@ Codex CLI is available on macOS, Windows, and Linux. On Windows, you can run it 
 
 ## Table Of Contents
 
+- [CLI And Slash Commands Field Guide](commands/cli-and-slash-commands.md)
 - Level 1: Setup And First Run
 - Level 2: Repo Navigation
 - Level 3: Editing And Refactoring
@@ -258,6 +259,10 @@ Detailed recipes live in [`workflows/`](workflows/):
 - [Testing Workflow](workflows/testing.md)
 - [Code Review Workflow](workflows/code-review.md)
 - [Git And PR Workflow](workflows/git-pr-workflow.md)
+
+## Technical References
+
+- [Codex CLI And Slash Commands Field Guide](commands/cli-and-slash-commands.md)
 
 ## Prompt Templates
 
